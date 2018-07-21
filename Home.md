@@ -22,7 +22,10 @@
 * ## Sqoop
 * ## Hive
 
-
+# Miscellaneous
+* ## Maven/Gradle
+* ## Git/SVN
+* ## AWS
 
 
 
