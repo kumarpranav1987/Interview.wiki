@@ -8,6 +8,12 @@
 * ## Hibernate
 * ## Struts
 # [Design Patterns](https://github.com/kumarpranav1987/Design_Patterns)
+# Big Data  
+* ## Hadoop(Map Reduce)  
+* ## Spark
+* ## Sqoop
+* ## Hive
+
 
 
 
