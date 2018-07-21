@@ -7,7 +7,7 @@
 * ## Spring
 * ## Hibernate
 * ## Struts
-# [Design Patterns([https://github.com/kumarpranav1987/Design_Patterns)
+# [Design Patterns](https://github.com/kumarpranav1987/Design_Patterns)
 
 
 
