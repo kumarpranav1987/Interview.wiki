@@ -1,6 +1,5 @@
 # Topics  
 
-***
 
 ## JAVA  
 ## Design Pattern  
