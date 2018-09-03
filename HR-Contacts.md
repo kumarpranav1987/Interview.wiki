@@ -3,6 +3,7 @@
 2)AMAZON 	 Gayathri Sabanayakam	gsabana@amazon.com	Bangalore  
 3)Microsoft krishna.reddy@microsoft.com Hyderabad  
 4)City Bank imroz.khan@citi.com Pune  
+5)BNP Paribas dhwani.gadhia@ext.asia.bnpparibas.com
 
 
 
