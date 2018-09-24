@@ -5,6 +5,7 @@ salinip@amazon.com Chennai
 3)Microsoft krishna.reddy@microsoft.com Hyderabad  
 4)City Bank imroz.khan@citi.com Pune  
 5)BNP Paribas dhwani.gadhia@ext.asia.bnpparibas.com
+6) Nice Systems Pune rajat.anchal@nice.com
 
 
 
