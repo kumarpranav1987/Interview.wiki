@@ -6,6 +6,8 @@ salinip@amazon.com Chennai
 4)City Bank imroz.khan@citi.com Pune  
 5)BNP Paribas dhwani.gadhia@ext.asia.bnpparibas.com  
 6) Nice Systems Pune rajat.anchal@nice.com
+7) Deutsche Bank Pune 	gunjan.chaphekar@db.com bhushan.vishwasrao@db.com
+
 
 
 
