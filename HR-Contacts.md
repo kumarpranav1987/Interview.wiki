@@ -8,7 +8,8 @@ salinip@amazon.com Chennai
 6) Nice Systems Pune rajat.anchal@nice.com  
 7) Deutsche Bank Pune 	gunjan.chaphekar@db.com bhushan.vishwasrao@db.com
 8) UBS PUNE neha-om-sharan.shukla@ubs.com
-
+9)Sales Force Madapa@salesforce.com Hyderabad  
+10)Barclays Nikhar.Srivastava@barclayscapital.com  Pune  
 
 
 
